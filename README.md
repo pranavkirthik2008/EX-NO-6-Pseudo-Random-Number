@@ -1,9 +1,6 @@
 
 # EX-NO-6-Pseudo-Random-Number
 
-## NAME:PRABANJAN R
-## REG NO:212224230198
-
 
 # AIM: 
 
